@@ -98,6 +98,43 @@ Ready to collaborate?
 </tr>
 </table>
 
+<!-- REPOSITORY DIRECTORY -->
+## Repository Directory
+
+### Full-Stack & Mobile Products
+
+| Repository | Description | Stack |
+| --- | --- | --- |
+| [CropChainFlutter](https://github.com/amdqeis/CropChainFlutter) | Multi-tier agricultural supply chain mobile app (Farmer, Distributor, Buyer) | Flutter, FastAPI, PostgreSQL, Docker |
+| [LockIt](https://github.com/amdqeis/LockIt) | EduQuas online examination platform with web-based browser proctoring | Next.js, TypeScript, Prisma, PostgreSQL |
+| [IMPAL](https://github.com/amdqeis/IMPAL) | SiBooking full-stack billiard table reservation system with Swagger docs | Next.js, TypeScript, Docker, Caddy |
+| [KeyLowrie](https://github.com/amdqeis/KeyLowrie) | KeySpace offline-first personal assistant for nutrition, finance, net worth & scheduler | Flutter, Drift/SQLite, Riverpod, Gemini API |
+| [Lumina](https://github.com/amdqeis/Lumina) | Public photography gallery synced from Google Drive via Cloud Integration Gateway | FastAPI, Next.js, PostgreSQL, Google Drive API |
+| [webUFT](https://github.com/amdqeis/webUFT) | UKM Fotografi Telkom University public web platform and internal ERP | Next.js, FastAPI, PostgreSQL, Docker |
+
+### Web & Portfolio
+
+| Repository | Description | Stack |
+| --- | --- | --- |
+| [WebPortofolio](https://github.com/amdqeis/WebPortofolio) | Personal developer portfolio with parallax motion and email contact API | Next.js 16, Tailwind CSS 4, Framer Motion |
+| [PhotographyPortofolio](https://github.com/amdqeis/PhotographyPortofolio) | Full-stack photography portfolio with built-in CMS and JWT authentication | React, Vite, Express, PostgreSQL/SQLite |
+
+### Social & Community Platforms
+
+| Repository | Description | Stack |
+| --- | --- | --- |
+| [indeksBahagia](https://github.com/amdqeis/indeksBahagia) | Survey Arrafi platform for monitoring school happiness index surveys | Next.js, Flask, PostgreSQL, Docker |
+| [SepuhCipamokolan](https://github.com/amdqeis/SepuhCipamokolan) | Elderly data management and welfare monitoring platform at RW level | Next.js, Flask, PostgreSQL |
+
+### Academic & Competitive Programming
+
+| Repository | Description | Stack |
+| --- | --- | --- |
+| [ShortestPath_AKA_FinalProject](https://github.com/amdqeis/ShortestPath_AKA_FinalProject) | Visualization and benchmark comparing Dijkstra and Bellman-Ford algorithms | Next.js, Flask, Python, TypeScript |
+| [CompetitiveProgramming](https://github.com/amdqeis/CompetitiveProgramming) | C++ solutions from CodeForces, FindIT, Prodigi, and SGCPA | C++ |
+| [tubes-std](https://github.com/amdqeis/tubes-std) | CLI student and activity manager using Multi-Linked List | C++ |
+| [tugas13](https://github.com/amdqeis/tugas13) | Twelve-Factor App SaaS to-do web application for Cloud Computing | JavaScript, Vite, Express |
+
 <!-- TECH STACK — curated & categorized -->
 ## Tech Stack
 
