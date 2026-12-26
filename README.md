@@ -7,7 +7,7 @@
 
 <!-- TAGLINE -->
 <samp>
-Ready to collaborate?
+Software engineering and web-based computational research. Open to collaboration.
 </samp>
 
 <br/><br/>
@@ -27,12 +27,12 @@ Ready to collaborate?
         #*#*+=+#%*#%%+*#%#####              name        : Keys
         *####%%#=::++*#%%%%##%#             role        : Informatics Student
        ###%#%%*::::-=++*%#%%#%%%            location    : Indonesia
-       %%%#%%*::::::::-++#%%%#%%%           status      : Undergrad @ Informatics
-      #%%%%%%-::::::::-=*#%%%%%%%           focus       : Builder | Learner
+       %%%#%%*::::::::-++#%%%#%%%           status      : Undergrad @ Telkom Univ.
+      #%%%%%%-::::::::-=*#%%%%%%%           focus       : Software Eng & Research
       %%%%%%*=+++++===+*%#*#*%%%%%
       %%%%%%+*++=+-..:-++===+#%%%%          languages   :
       %%%%%=::::::::..::::----*%%%            ↳ Go · Rust · Python · C++
-       %%%#-::::::::---::::--==%%#            ↳ TypeScript · Bash
+       %%%#-::::::::---::::--==%%#            ↳ TypeScript · Dart · Bash
        %#**=--:::::*+===::---=-%%%
        ##+++=---::::::==-=---%%%##          interests   :
         #%%@======++-:--===-=%@%##            ↳ Machine Learning & Autonomous AI
@@ -51,9 +51,9 @@ Ready to collaborate?
 <!-- CURRENTLY -->
 ## Currently Working On
 
-- **Autonomous AI** — exploring agent architectures & decision-making systems
-- **Digital Forensics** — investigating artifacts, memory analysis, and incident response
-- **Cryptography** — classical & modern crypto, CTF challenges
+- **Autonomous AI** — designing agent architectures and automated decision-making workflows.
+- **Digital Forensics** — analyzing system artifacts, memory dumps, and incident response trails.
+- **Cryptography** — studying classical and modern cryptosystems alongside CTF challenges.
 
 <!-- FEATURED PROJECTS -->
 ## Featured Projects
@@ -63,52 +63,47 @@ Ready to collaborate?
 <td width="50%" valign="top">
 
 ### CropChain
-<p><em>Mobile app that digitizes multi-tier agricultural distribution — connecting Farmers, Distributors & Buyers with role-based workflows and integrated payment.</em></p>
+<p><em>Multi-tier agricultural supply chain app connecting farmers, distributors, and buyers with role-based workflows and integrated checkout.</em></p>
 
 [![Public Repo](https://img.shields.io/badge/Repository-Public-brightgreen?style=flat-square&logo=github)](https://github.com/amdqeis/CropChainFlutter)
-[![Flutter](https://img.shields.io/badge/Mobile-Flutter%20%2B%20Dart-02569B?style=flat-square&logo=flutter)](https://github.com/amdqeis/CropChainFlutter)
-[![FastAPI](https://img.shields.io/badge/Backend-FastAPI%20%2B%20PostgreSQL-009688?style=flat-square&logo=fastapi)](https://github.com/amdqeis/CropChainFlutter)
+<img src="https://img.shields.io/badge/Mobile-Flutter%20%2B%20Dart-02569B?style=flat-square&logo=flutter" alt="Flutter + Dart" />
+<img src="https://img.shields.io/badge/Backend-FastAPI%20%2B%20PostgreSQL-009688?style=flat-square&logo=fastapi" alt="FastAPI + PostgreSQL" />
 
-<br/>
-
-- **3-Role System** — Farmer offers harvest → Distributor selects & consolidates → Buyer shops retail/wholesale
-- **Flutter Stack** — Riverpod state management, GoRouter role-based routing, Dio + JWT interceptor
-- **Backend** — FastAPI + PostgreSQL (asyncpg) + Redis queue, SQLAlchemy ORM, Alembic migrations
-- **Payment** — Deterministic fake gateway (default) & Midtrans Snap/Core API sandbox adapter
+- **Role-Based Flow** — Farmers submit harvest offers, distributors curate inventory, and buyers purchase retail or wholesale.
+- **Mobile Client** — Flutter with Riverpod state management, GoRouter role guards, and Dio with JWT interceptors.
+- **Backend** — FastAPI, PostgreSQL (`asyncpg`), Redis task queue, SQLAlchemy ORM, and Alembic migrations.
+- **Payments** — Deterministic mock gateway for local testing with an optional Midtrans Snap/Core API sandbox adapter.
 
 </td>
 <td width="50%" valign="top">
 
-### WebWave1D `🔒 Research`
-<p><em>Web-based 1D wave hydrodynamics Digital Twin platform — Variational Boussinesq solver (Rust → WASM) with real-time 3D visualization and AI-assisted paper extraction.</em></p>
+### WebWave1D
+<p><em>Web-based 1D wave hydrodynamics digital twin powered by a Rust-to-WASM Variational Boussinesq solver with real-time 3D visualization.</em></p>
 
-[![Private Repo](https://img.shields.io/badge/Repository-Research-red?style=flat-square&logo=github)](https://github.com/amdqeis)
-[![Rust & WASM](https://img.shields.io/badge/Engine-Rust%20%2B%20WebAssembly-orange?style=flat-square&logo=rust)](https://github.com/amdqeis)
-[![Boussinesq](https://img.shields.io/badge/Model-Variational%20Boussinesq%201D-blue?style=flat-square)](https://github.com/amdqeis)
+<img src="https://img.shields.io/badge/Repository-Research%20%C2%B7%20Private-red?style=flat-square&logo=github" alt="Research Private" />
+<img src="https://img.shields.io/badge/Engine-Rust%20%2B%20WebAssembly-orange?style=flat-square&logo=rust" alt="Rust + WebAssembly" />
+<img src="https://img.shields.io/badge/Model-Variational%20Boussinesq%201D-blue?style=flat-square" alt="Variational Boussinesq 1D" />
 
-<br/>
-
-- **SVB1D Core** — Rust engine (316 unit tests) compiled to WASM; multi-mode dispersive solver up to $kh \approx 17$
-- **Wave Types** — Monochromatic, JONSWAP irregular spectrum & solitary wave forcing
-- **Frontend** — React + Vite + TypeScript, retro Windows XP Luna UI, 2D Canvas 60 FPS & Three.js 3D flume
-- **AI Backend** — FastAPI + Gemini API; auto-extracts simulation parameters from hydrodynamics PDFs
-- **Live Analysis** — 3 interactive wave gauges, $S(f)$ spectrum, $H_s$ estimation & energy ratio tracking
+- **SVB1D Solver** — Rust engine (316 unit tests) compiled to WebAssembly, handling multi-mode dispersion up to $kh \approx 17$ across monochromatic, JONSWAP, and solitary waves.
+- **Visualization** — React, Vite, and TypeScript frontend featuring a 60 FPS 2D Canvas view and a Three.js 3D wave flume.
+- **AI Parameter Extraction** — FastAPI and Gemini API pipeline that extracts simulation parameters directly from hydrodynamics papers.
+- **Live Telemetry** — Interactive wave gauges with real-time $S(f)$ spectra, $H_s$ estimation, and energy conservation tracking.
 
 </td>
 </tr>
 </table>
 
-<!-- REPOSITORY DIRECTORY -->
-## Repository Directory
+<details>
+<summary><strong>Browse All Public Repositories by Category (14)</strong></summary>
 
 ### Full-Stack & Mobile Products
 
 | Repository | Description | Stack |
 | --- | --- | --- |
-| [CropChainFlutter](https://github.com/amdqeis/CropChainFlutter) | Multi-tier agricultural supply chain mobile app (Farmer, Distributor, Buyer) | Flutter, FastAPI, PostgreSQL, Docker |
+| [CropChainFlutter](https://github.com/amdqeis/CropChainFlutter) | Multi-tier agricultural supply chain mobile app for farmers, distributors, and buyers | Flutter, FastAPI, PostgreSQL, Docker |
 | [LockIt](https://github.com/amdqeis/LockIt) | EduQuas online examination platform with web-based browser proctoring | Next.js, TypeScript, Prisma, PostgreSQL |
 | [IMPAL](https://github.com/amdqeis/IMPAL) | SiBooking full-stack billiard table reservation system with Swagger docs | Next.js, TypeScript, Docker, Caddy |
-| [KeyLowrie](https://github.com/amdqeis/KeyLowrie) | KeySpace offline-first personal assistant for nutrition, finance, net worth & scheduler | Flutter, Drift/SQLite, Riverpod, Gemini API |
+| [KeyLowrie](https://github.com/amdqeis/KeyLowrie) | KeySpace offline-first personal assistant for nutrition, finance, net worth, and scheduling | Flutter, Drift/SQLite, Riverpod, Gemini API |
 | [Lumina](https://github.com/amdqeis/Lumina) | Public photography gallery synced from Google Drive via Cloud Integration Gateway | FastAPI, Next.js, PostgreSQL, Google Drive API |
 | [webUFT](https://github.com/amdqeis/webUFT) | UKM Fotografi Telkom University public web platform and internal ERP | Next.js, FastAPI, PostgreSQL, Docker |
 
@@ -124,7 +119,7 @@ Ready to collaborate?
 | Repository | Description | Stack |
 | --- | --- | --- |
 | [indeksBahagia](https://github.com/amdqeis/indeksBahagia) | Survey Arrafi platform for monitoring school happiness index surveys | Next.js, Flask, PostgreSQL, Docker |
-| [SepuhCipamokolan](https://github.com/amdqeis/SepuhCipamokolan) | Elderly data management and welfare monitoring platform at RW level | Next.js, Flask, PostgreSQL |
+| [SepuhCipamokolan](https://github.com/amdqeis/SepuhCipamokolan) | Elderly data management and welfare monitoring platform at the RW level | Next.js, Flask, PostgreSQL |
 
 ### Academic & Competitive Programming
 
@@ -132,10 +127,12 @@ Ready to collaborate?
 | --- | --- | --- |
 | [ShortestPath_AKA_FinalProject](https://github.com/amdqeis/ShortestPath_AKA_FinalProject) | Visualization and benchmark comparing Dijkstra and Bellman-Ford algorithms | Next.js, Flask, Python, TypeScript |
 | [CompetitiveProgramming](https://github.com/amdqeis/CompetitiveProgramming) | C++ solutions from CodeForces, FindIT, Prodigi, and SGCPA | C++ |
-| [tubes-std](https://github.com/amdqeis/tubes-std) | CLI student and activity manager using Multi-Linked List | C++ |
+| [tubes-std](https://github.com/amdqeis/tubes-std) | CLI student and activity manager implemented with a Multi-Linked List | C++ |
 | [tugas13](https://github.com/amdqeis/tugas13) | Twelve-Factor App SaaS to-do web application for Cloud Computing | JavaScript, Vite, Express |
 
-<!-- TECH STACK — curated & categorized -->
+</details>
+
+<!-- TECH STACK -->
 ## Tech Stack
 
 **Languages**
@@ -145,20 +142,24 @@ Ready to collaborate?
 ![C++](https://img.shields.io/badge/C++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 ![TypeScript](https://img.shields.io/badge/TypeScript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-%230175C2.svg?style=for-the-badge&logo=dart&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white)
 
-**ML / Data Science**
+**ML & Data Science**
 
 ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
 
-**Web & Frameworks**
+**Web & Mobile**
 
 ![React](https://img.shields.io/badge/React-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
 ![Next.js](https://img.shields.io/badge/Next.js-black?style=for-the-badge&logo=next.js&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
+![Flask](https://img.shields.io/badge/Flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white)
+![Express](https://img.shields.io/badge/Express-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
 ![TailwindCSS](https://img.shields.io/badge/Tailwind-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
 
 **DevOps & CI/CD**
@@ -172,29 +173,24 @@ Ready to collaborate?
 
 ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white)
+![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
 ![Nginx](https://img.shields.io/badge/Nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white)
 
 <!-- ACHIEVEMENTS -->
 ## Achievements & Competitions
 
-- **Finalist** — **Computing Competitive Programming 2024**  
-  *Computing Laboratory, Telkom University* · [View Certificate ↗](./assets/certificates/2024-Mandiri-CCP%20Competitive%20Programming-Peserta.png)
-
-- **University Representative** — **GEMASTIK 2025 (Competitive Programming Division)**  
-  *National ICT Student Competition* · [View Certificate ↗](./assets/certificates/2025-Belmawa-GEMASTIK%20Divisi%20Competitive%20Programming-Peserta.png)
+- **Finalist** — Computing Competitive Programming 2024, *Computing Laboratory, Telkom University* ([Certificate](./assets/certificates/2024-Mandiri-CCP%20Competitive%20Programming-Peserta.png))
+- **University Representative** — GEMASTIK 2025 (Competitive Programming Division), *Belmawa National ICT Student Competition* ([Certificate](./assets/certificates/2025-Belmawa-GEMASTIK%20Divisi%20Competitive%20Programming-Peserta.png))
 
 <!-- GITHUB STATS -->
 ## GitHub Stats
 
 <div align="center">
-
-<img width="49%" src="https://github-readme-stats.shion.dev/api?username=amdqeis&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&show_icons=true" />
-<img width="49%" src="https://streak-stats.demolab.com/?user=amdqeis&theme=tokyonight&hide_border=true" />
-
-<br/>
-
-<img width="40%" src="https://github-readme-stats.shion.dev/api/top-langs/?username=amdqeis&theme=tokyonight&hide_border=true&layout=compact&langs_count=8" />
-
+  <img width="48%" src="./github/stats.svg" alt="GitHub Overview and Top Languages" />
+  <img width="48%" src="./github/metrics.svg" alt="Contribution Calendar Metrics" />
+  <br/><br/>
+  <img width="48%" src="https://streak-stats.demolab.com/?user=amdqeis&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </div>
 
 <!-- CONTRIBUTION SNAKE -->
@@ -208,26 +204,17 @@ Ready to collaborate?
 </picture>
 </div>
 
-<!-- ACTIVITY GRAPH -->
-## Activity
-
-<div align="center">
-
-<img src="./github/metrics.svg" alt="Metrics" />
-
-</div>
-
 <!-- FOOTER -->
 <div align="center">
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=amdqeis&style=for-the-badge&color=A177FE&label=PROFILE+VIEWS" />
+<img src="https://komarev.com/ghpvc/?username=amdqeis&style=for-the-badge&color=A177FE&label=PROFILE+VIEWS" alt="Profile Views" />
 
 <br/><br/>
 
 <samp>
-"Failing is how you learn. Not trying is how you lose"
+"Failing is how you learn. Not trying is how you lose."
 </samp>
 
 </div>
