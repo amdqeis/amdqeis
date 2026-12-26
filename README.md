@@ -101,7 +101,7 @@ Software engineering and web-based computational research. Open to collaboration
 | Repository | Description | Stack |
 | --- | --- | --- |
 | [CropChainFlutter](https://github.com/amdqeis/CropChainFlutter) | Multi-tier agricultural supply chain mobile app for farmers, distributors, and buyers | Flutter, FastAPI, PostgreSQL, Docker |
-| [LockIt](https://github.com/amdqeis/LockIt) | EduQuas online examination platform with web-based browser proctoring | Next.js, TypeScript, Prisma, PostgreSQL |
+| [Eduquas](https://github.com/amdqeis/Eduquas) | Online examination platform with web-based browser proctoring | Next.js, TypeScript, Prisma, PostgreSQL |
 | [IMPAL](https://github.com/amdqeis/IMPAL) | SiBooking full-stack billiard table reservation system with Swagger docs | Next.js, TypeScript, Docker, Caddy |
 | [KeyLowrie](https://github.com/amdqeis/KeyLowrie) | KeySpace offline-first personal assistant for nutrition, finance, net worth, and scheduling | Flutter, Drift/SQLite, Riverpod, Gemini API |
 | [Lumina](https://github.com/amdqeis/Lumina) | Public photography gallery synced from Google Drive via Cloud Integration Gateway | FastAPI, Next.js, PostgreSQL, Google Drive API |
