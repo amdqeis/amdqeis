@@ -94,7 +94,7 @@ Software engineering and web-based computational research. Open to collaboration
 </table>
 
 <details>
-<summary><strong>Browse All Public Repositories by Category (14)</strong></summary>
+<summary><strong>Browse All Public Repositories by Category (15)</strong></summary>
 
 ### Full-Stack & Mobile Products
 
@@ -120,6 +120,7 @@ Software engineering and web-based computational research. Open to collaboration
 | --- | --- | --- |
 | [indeksBahagia](https://github.com/amdqeis/indeksBahagia) | Survey Arrafi platform for monitoring school happiness index surveys | Next.js, Flask, PostgreSQL, Docker |
 | [SepuhCipamokolan](https://github.com/amdqeis/SepuhCipamokolan) | Elderly data management and welfare monitoring platform at the RW level | Next.js, Flask, PostgreSQL |
+| [RDK](https://github.com/amdqeis/RDK) | Cipamokolan family data management and demographic analytics platform (RW 01-RW 12) | Flask, PostgreSQL, Pandas, Docker |
 
 ### Academic & Competitive Programming
 
