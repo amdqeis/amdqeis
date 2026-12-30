@@ -13,7 +13,7 @@ Software engineering and web-based computational research. Open to collaboration
 <br/><br/>
 
 <!-- SOCIAL BADGES -->
-[![Portfolio](https://img.shields.io/badge/Portfolio-keispace.cloud-6C63FF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://amdqeis.tech)
+<a href="https://amdqeis.tech"><img src="./assets/amdqeis-full-mono-white.png" alt="amdqeis.tech portfolio" width="220" /></a>
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://instagram.com/amdqeis__)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/amdqeis)
 [![Community Services](https://img.shields.io/badge/GitHub_Project-Community_Services-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/users/amdqeis/projects/6)
